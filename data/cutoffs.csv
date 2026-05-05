@@ -1,0 +1,50 @@
+year,category,quota,state,college_name,course,closing_rank
+2026,GEN,AIQ,All India,AIIMS New Delhi,MBBS,60
+2026,GEN,AIQ,All India,Maulana Azad Medical College,MBBS,650
+2026,GEN,AIQ,All India,VMMC and Safdarjung Hospital,MBBS,1100
+2026,GEN,AIQ,All India,Lady Hardinge Medical College,MBBS,1300
+2026,GEN,AIQ,All India,Seth GS Medical College Mumbai,MBBS,1850
+2026,GEN,AIQ,All India,Grant Medical College Mumbai,MBBS,2100
+2026,GEN,AIQ,All India,Madras Medical College Chennai,MBBS,2400
+2026,GEN,AIQ,All India,Stanley Medical College Chennai,MBBS,3200
+2026,GEN,AIQ,All India,Osmania Medical College Hyderabad,MBBS,3400
+2026,GEN,AIQ,All India,King George Medical University Lucknow,MBBS,3600
+2026,GEN,AIQ,All India,SMS Medical College Jaipur,MBBS,3900
+2026,GEN,AIQ,All India,BJ Medical College Ahmedabad,MBBS,4300
+2026,GEN,AIQ,All India,Government Medical College Chandigarh,MBBS,4700
+2026,GEN,AIQ,All India,Government Medical College Kozhikode,MBBS,5200
+2026,GEN,AIQ,All India,Government Medical College Thiruvananthapuram,MBBS,6100
+2026,GEN,AIQ,All India,Government Medical College Nagpur,MBBS,7600
+2026,GEN,AIQ,All India,Government Medical College Amritsar,MBBS,9200
+2026,GEN,AIQ,All India,Government Medical College Patiala,MBBS,11800
+2026,GEN,AIQ,All India,Government Dental College Mumbai,BDS,25000
+2026,GEN,AIQ,All India,Manipal College of Dental Sciences,BDS,38000
+2026,GEN,AIQ,All India,Banaras Hindu University Ayurveda,AYUSH,85000
+2026,GEN,AIQ,All India,NIA Jaipur Ayurveda,AYUSH,98000
+2026,GEN,AIQ,All India,Institute of Allied Health Delhi,ALLIED,150000
+2026,GEN,AIQ,All India,Allied Medical Sciences Bengaluru,ALLIED,220000
+2026,OBC,AIQ,All India,King George Medical University,MBBS,4200
+2026,EWS,AIQ,All India,King George Medical University,MBBS,5100
+2026,EWS,AIQ,All India,SMS Medical College Jaipur,MBBS,6100
+2026,EWS,AIQ,All India,Government Medical College Chandigarh,MBBS,7600
+2026,SC,AIQ,All India,Government Medical College Nagpur,MBBS,22000
+2026,GEN,STATE,Karnataka,Bangalore Medical College,MBBS,2100
+2026,GEN,STATE,Karnataka,ESIC Medical College Gulbarga,MBBS,17000
+2026,GEN,STATE,Karnataka,Mysore Medical College,MBBS,6200
+2026,GEN,STATE,Karnataka,Shimoga Institute of Medical Sciences,MBBS,22000
+2026,GEN,STATE,Karnataka,Vijayanagar Institute of Medical Sciences,MBBS,26000
+2026,GEN,STATE,Karnataka,KIMS Hubballi,MBBS,15500
+2026,GEN,STATE,Karnataka,Hassan Institute of Medical Sciences,MBBS,29000
+2026,GEN,STATE,Karnataka,Belgaum Institute of Medical Sciences,MBBS,31000
+2026,GEN,STATE,Karnataka,Koppal Institute of Medical Sciences,MBBS,35000
+2026,OBC,STATE,Karnataka,Mysore Medical College,MBBS,9500
+2026,EWS,STATE,Karnataka,Mysore Medical College,MBBS,11200
+2026,EWS,STATE,Karnataka,ESIC Medical College Gulbarga,MBBS,20100
+2026,GEN,STATE,Karnataka,Government Dental College Bangalore,BDS,28000
+2026,GEN,STATE,Karnataka,MR Ambedkar Dental College,BDS,42000
+2026,GEN,STATE,Karnataka,Rajarajeswari Dental College,BDS,56000
+2026,GEN,STATE,Karnataka,SDM College of Ayurveda Hassan,AYUSH,102000
+2026,GEN,STATE,Karnataka,Government Ayurveda Medical College Mysuru,AYUSH,128000
+2026,GEN,STATE,Karnataka,Allied Health Institute Mysuru,ALLIED,240000
+2026,GEN,AIQ,All India,Government Ayurveda College Jaipur,AYUSH,90000
+2026,GEN,AIQ,All India,Allied Institute of Health Sciences Pune,ALLIED,220000
